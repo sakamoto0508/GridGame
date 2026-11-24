@@ -40,23 +40,6 @@ EnemyBrain（行動目的） → GridPathfindingSystem（経路探索）
                     Movement / Bomb処理
 ```
 
-## テストコード・検証範囲
-
-`Assets/Scripts/Tests/EditMode`に次のNUnitテストコードがあります。
-
-| ファイル | テスト対象 |
-| --- | --- |
-| [GridUtilityTests.cs](Assets/Scripts/Tests/EditMode/GridUtilityTests.cs) | 座標変換、負の座標、グリッド境界 |
-| [ExplosionSystemTests.cs](Assets/Scripts/Tests/EditMode/ExplosionSystemTests.cs) | 爆風範囲、障害物、端の処理 |
-| [GridPathfindingSystemTests.cs](Assets/Scripts/Tests/EditMode/GridPathfindingSystemTests.cs) | BFS退避、安全セル、危険セル、行き止まり、落下 |
-
-**注**：これはテストコードの存在と対象範囲を示したものであり、今回Unity Test Runnerでの実行成功を確認したものではありません。A*やDijkstra、連鎖爆発時刻予測の全面的なテスト完了も意味しません。
-
-### 今後の改善
-
-- A* / Dijkstra / 連鎖爆発の境界条件のテストを追加
-- 実グリッド規模で探索ノード数、処理時間、GC Allocを計測
-- A* / Dijkstraの候補ノード選択は現在線形走査。必要な場合にPriority Queueの導入を検討
 
 ## 開き方
 
